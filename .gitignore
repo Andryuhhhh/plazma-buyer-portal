@@ -1,0 +1,25 @@
+# Local task materials and planning
+/materials*.zip
+/Plazma-start*.zip
+/AGENTS.md
+/.work/
+/brief.md
+/positions.csv
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+# Dependencies and build artifacts
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
